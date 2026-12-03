@@ -1,0 +1,104 @@
+:root {
+  --ink: #14261f;
+  --paper: #f2f5f3;
+  --paper-2: #e4ebe7;
+  --saffron: #f0b323;
+  --chilli: #c8352b;
+  --muted: #55655e;
+  --brand-color: var(--saffron); /* customer menu mein restaurant ka rang yahin aayega */
+  --bs-body-font-family: 'Hind', system-ui, sans-serif;
+  --bs-body-color: var(--ink);
+  --bs-body-bg: var(--paper);
+}
+h1, h2, h3, .brand, .price, .stat-v { font-family: 'Bricolage Grotesque', 'Hind', sans-serif; letter-spacing: -0.02em; }
+a { color: var(--ink); }
+:focus-visible { outline: 3px solid var(--ink); outline-offset: 2px; }
+.fine { color: var(--muted); font-size: .95rem; }
+
+.brand { font-weight: 800; font-size: 1.5rem; text-decoration: none; color: var(--ink); }
+.brand span { background: var(--saffron); padding: 0 .25rem; margin-left: 1px; }
+.site-nav { padding: 1rem 0; }
+.site-nav .nav-link { color: var(--ink); }
+
+.btn { border-radius: 4px; font-weight: 600; }
+.btn-saffron { background: var(--saffron); color: var(--ink); border: 2px solid var(--ink); }
+.btn-saffron:hover { background: #ffc43d; color: var(--ink); }
+.btn-ink { background: var(--ink); color: #fff; border: 2px solid var(--ink); }
+.btn-ink:hover { background: #0b1712; color: #fff; }
+.btn-outline-ink { border: 2px solid var(--ink); color: var(--ink); }
+.btn-outline-ink:hover { background: var(--ink); color: #fff; }
+.form-control { border-radius: 4px; border-color: #9fb0a8; }
+.form-control:focus { border-color: var(--ink); box-shadow: 0 0 0 3px rgba(240,179,35,.5); }
+
+.hero { padding: 4rem 0 5rem; }
+.hero h1 { font-size: clamp(2.2rem, 5vw, 3.8rem); font-weight: 800; line-height: 1.08; max-width: 18ch; }
+.lead-text { font-size: 1.2rem; max-width: 52ch; margin-top: 1.25rem; line-height: 1.6; }
+
+.sticker { background: #fff; border: 2px solid var(--ink); padding: 1.25rem 1.25rem .75rem; width: 270px; transform: rotate(3deg); box-shadow: 8px 8px 0 var(--ink); text-align: center; }
+.qr { display: grid; grid-template-columns: repeat(11, 1fr); gap: 2px; }
+.qr i { aspect-ratio: 1; background: transparent; }
+.qr i.on { background: var(--ink); }
+.sticker-t { margin: .9rem 0 0; font-weight: 600; }
+.sticker-n { margin: 0; font-family: 'Bricolage Grotesque'; font-size: 2.2rem; font-weight: 800; }
+
+.block { padding: 4.5rem 0; }
+.block.alt { background: var(--paper-2); }
+.block h2 { font-size: 2rem; font-weight: 800; margin-bottom: 1.5rem; max-width: 22ch; }
+.block p { max-width: 55ch; line-height: 1.65; }
+
+.steps { list-style: none; padding: 0; margin: 0; counter-reset: s; max-width: 720px; }
+.steps li { counter-increment: s; display: grid; grid-template-columns: 3rem 1fr; padding: 1rem 0; border-top: 1px solid #9fb0a8; }
+.steps li::before { content: counter(s); font-family: 'Bricolage Grotesque'; font-weight: 800; font-size: 1.6rem; grid-row: span 2; }
+.steps li span { color: var(--muted); }
+
+.price-list { max-width: 720px; }
+.price-row { display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding: 1.1rem 0; border-top: 1px solid #9fb0a8; }
+.price { font-size: 1.8rem; font-weight: 800; }
+.price small { font-size: .9rem; font-weight: 400; font-family: 'Hind'; color: var(--muted); }
+
+.site-footer { padding: 2rem 0; border-top: 2px solid var(--ink); font-size: .95rem; }
+.site-footer a { margin-left: .5rem; }
+
+.auth { max-width: 520px; padding-top: 3rem; padding-bottom: 5rem; }
+.auth h1 { font-weight: 800; font-size: 2rem; }
+
+.dash { display: flex; min-height: 100vh; }
+.side { width: 230px; background: var(--ink); padding: 1.5rem 1rem; display: flex; flex-direction: column; gap: 2rem; flex-shrink: 0; }
+.side .brand { color: #fff; }
+.side nav { display: flex; flex-direction: column; gap: .25rem; flex: 1; }
+.side nav a, .logout { color: #cfdcd5; text-decoration: none; padding: .55rem .75rem; border-radius: 4px; }
+.side nav a.active { background: var(--saffron); color: var(--ink); font-weight: 600; }
+.side nav a:hover:not(.active) { background: rgba(255,255,255,.08); }
+.dash-main { flex: 1; padding: 2rem; min-width: 0; }
+.dash-h { font-size: 1.9rem; font-weight: 800; margin-bottom: 1.25rem; }
+.dash-h2 { font-size: 1.2rem; font-weight: 800; }
+.stat { background: #fff; border: 1px solid #9fb0a8; padding: 1rem 1.25rem; }
+.stat-v { font-size: 2rem; font-weight: 800; }
+.live-orders:fullscreen { box-sizing: border-box; width: 100%; height: 100%; overflow: auto; padding: clamp(1rem, 3vw, 3rem); background: var(--paper); }
+.live-orders:fullscreen .dash-h { font-size: clamp(2rem, 4vw, 3rem); }
+.live-orders:fullscreen .table { font-size: clamp(1rem, 1.4vw, 1.35rem); }
+.live-orders:fullscreen .table > :not(caption) > * > * { padding: 1rem .75rem; }
+.public-menu { width: 100%; min-height: 100vh; min-height: 100dvh; background: var(--paper); }
+.public-menu:fullscreen { box-sizing: border-box; width: 100%; height: 100vh; overflow: auto; }
+.public-menu:fullscreen .public-menu-fullscreen-toggle { position: fixed; top: 1rem; right: 1rem; z-index: 1030; }
+.public-menu:fullscreen > .container { max-width: 1440px; }
+.public-menu header h1 { font-weight: 800; text-decoration: underline; text-decoration-color: var(--brand-color); text-decoration-thickness: .2rem; text-underline-offset: .3rem; }
+.public-menu-logo { max-width: 180px; max-height: 100px; object-fit: contain; }
+.public-menu .card-img-top { height: 180px; object-fit: cover; }
+.public-menu-categories { overflow-x: auto; }
+.public-cart { position: sticky; top: 1rem; }
+.public-payment-qr { width: 240px; max-width: 100%; }
+@media (max-width: 767px) {
+  .dash { flex-direction: column; }
+  .side { width: 100%; flex-direction: row; flex-wrap: wrap; gap: .5rem; padding: .75rem; }
+  .side nav { flex-direction: row; flex-wrap: wrap; }
+}
+@media (max-width: 991px) { .public-cart { position: static; } }
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+
+.lang { display: inline-flex; border: 2px solid var(--ink); border-radius: 4px; overflow: hidden; }
+.lang button { background: transparent; border: 0; padding: .25rem .7rem; font: inherit; font-size: .9rem; color: var(--ink); cursor: pointer; }
+.lang button[aria-pressed="true"] { background: var(--ink); color: #fff; }
+.side .lang { border-color: #cfdcd5; align-self: flex-start; margin-left: .75rem; }
+.side .lang button { color: #cfdcd5; }
+.side .lang button[aria-pressed="true"] { background: var(--saffron); color: var(--ink); }
